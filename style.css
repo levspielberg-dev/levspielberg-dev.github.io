@@ -1,0 +1,73 @@
+body{
+	background-color: lightblue;
+	font-family: arial, sans-serif;
+}
+
+
+h1{
+	color: olivedrab;
+	filter: brightness(100%);
+}
+
+a{
+	color: salmon;
+
+}
+
+span {
+	font-size: 48 ;
+	font-family: cursive;
+	color: magenta;
+}
+
+
+.FaceGenerator {
+	background-color: lightseagreen;
+}
+
+.OriginStory {
+	background-color: slateblue;
+}
+
+.Bio {
+	background-color: magenta;
+}
+.sax {
+  
+  width: 400px;
+  filter: grayscale(100%);
+   border-radius: 20px;
+ 
+      contrast: 130%;
+      
+      filter: drop-shadow(0 0 10px magenta)
+            drop-shadow(0 0 20px cyan);
+        }
+ .Music {
+ 	background-color: darkgrey;
+ }
+ .Biotext{
+ 	transform: translateY(-15px);
+ }
+ .LS {
+ 	background-color: mediumpurple;
+ }
+ #LOSP {
+ 	filter: brightness(40%);
+ }
+ .EXCL {
+ 	background-color: skyblue;
+ }
+ .EXCORPSE {
+ 	background-color: pink;
+ 	filter: saturate(150%);
+ }
+ .OPT {
+ 	background-color: gold;
+ 	filter: sepia(110%);
+ }
+.DP {
+	background-color: cornsilk;
+	filter: brightness(80%);
+	filter: saturate(150%);
+}
